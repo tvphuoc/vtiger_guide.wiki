@@ -37,4 +37,21 @@ Hãy làm theo các bước tương tự để thiết lập tài khoản Yahoo 
 
 **Configure Vtiger Outgoing server with Exchange Server (or) Office 365?**
 ***
+Đi qua các bước sau để định cấu hình máy chủ Thư đi với tài khoản Exchange hoặc Office 365.
 
+Trước khi định cấu hình, chúng tôi cần biết một số chi tiết về máy chủ SMTP Exchange hoặc Office365 của bạn từ quản trị viên của bạn.
+
+1) Cổng SMTP của máy chủ
+2) Tên máy chủ SMTP
+3) Phương thức mã hóa (ssl / tls)
+-> Các phương thức mã hóa mặc định cho Exchange hoặc Office365 là TLS
+
+Bây giờ, trong cài đặt Máy chủ thư đi.
+
+Chọn Kiểu máy chủ là Office 365 từ trình đơn thả xuống.
+Nhập trường Tên máy chủ là EncryptionMethod: // Tên máy chủ SMTP: Cổng SMTP
+(Ví dụ: - tls: //smtp.office365.com: 587 (hoặc) tls: //smtp.exchange.com: 587)
+Nhập tên người dùng, mật khẩu và email từ
+Bật hộp kiểm Yêu cầu xác thực
+Nhấp vào lưu
+Lưu ý !: Đối với tài khoản Office365 Từ Email là bắt buộc và phải giống với Tên người dùng, vì Microsoft sẽ không cho phép gửi email có địa chỉ email khác. Vtiger gửi một email thử nghiệm trong khi định cấu hình, vì vậy nếu Từ email và Tên người dùng khác nhau, việc gửi email sẽ không thành công.
