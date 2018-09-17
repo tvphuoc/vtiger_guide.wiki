@@ -55,3 +55,40 @@ Nhập tên người dùng, mật khẩu và email từ
 Bật hộp kiểm Yêu cầu xác thực
 Nhấp vào lưu
 Lưu ý !: Đối với tài khoản Office365 Từ Email là bắt buộc và phải giống với Tên người dùng, vì Microsoft sẽ không cho phép gửi email có địa chỉ email khác. Vtiger gửi một email thử nghiệm trong khi định cấu hình, vì vậy nếu Từ email và Tên người dùng khác nhau, việc gửi email sẽ không thành công.
+**Đối với các tài khoản khác.**
+Nếu bạn đang sử dụng bất kỳ tài khoản thư nào khác không được liệt kê trong Vtiger, hãy làm theo các bước dưới đây:
+
+Trong Server Type drop-down menu, chọn Others
+Nhập Tên Máy chủ, Tên người dùng và Mật khẩu của tài khoản của bạn
+Chỉ định địa chỉ From Email. Tất cả các email sẽ được gửi từ id email bạn đã chỉ định ở đây. Ví dụ: Nếu máy chủ thư đi của bạn là Rediffmail, id Gmail của bạn sẽ được sử dụng để gửi thư, tức là yourusername@rediffmail.com
+Nhấp vào hộp kiểm để bật xác thực trước khi gửi email.
+Nếu máy chủ email của bạn cho phép ghi đè địa chỉ FROM, vui lòng bật hộp kiểm này. Nó sẽ cho phép người dùng chọn địa chỉ TỪ khi gửi email quảng cáo đến khách hàng của bạn.
+Bạn có thể xem danh sách email chưa được xác minh trong trang Cài đặt email.
+
+**Email Tracking(Theo dõi email)**
+Quản lý Khách hàng tiềm năng và Danh sách liên hệ của bạn với cuối cùng theo dõi tương tác email một-một của họ bằng cách bật hộp kiểm Theo dõi email.
+
+Chú thích! Email được gửi từ Chiến dịch email luôn được theo dõi theo mặc định và không phụ thuộc vào cài đặt này.
+**Reply-To Address(Địa chỉ trả lời)**
+Configure your Reply-To emails for Cases and Ad-hoc emails. Choose any one of the three options mentioned below for Reply-To email:
+
+* User’s Primary Email address - The primary email configured in My Preferences.
+* User’s Primary Group Email - The email address of the primary group configured in My Preferences.
+* Outgoing email address - The email address configured in Mail Server Settings (SMTP).
+* Helpdesk Email/Other - Enter the Reply-To email id and the name to which customer will send a reply.
+**Email Verification(Email xác thực)**
+Xác minh email là một dịch vụ giúp bạn dọn sạch danh sách email bằng cách xác thực địa chỉ email để cải thiện khả năng phân phối.
+
+Trong Vtiger, ngăn chặn email giả mạo và tránh các email đích trong thư mục spam bằng cách xác minh tất cả các địa chỉ email được thêm vào trong cá thể của bạn.
+
+Xác minh địa chỉ email được thêm vào tên người dùng, email chính của người dùng và từ các trường email trả lời email cài đặt(Email settings).
+Địa chỉ email được sử dụng trong nhiều lĩnh vực cần xác minh một lần từ bất kỳ khu vực nào.
+
+Quản trị viên có thể gửi liên kết xác minh đến địa chỉ email được thêm vào từ trường và các trường trả lời bằng cách nhấp vào biểu tượng cảnh báo.
+Nếu bạn sở hữu địa chỉ email, hãy mở email xác minh và nhấp vào Có, tôi sở hữu nút myemailaddres@domain.com.
+
+Hãy nhớ!
+1. Mỗi địa chỉ email từ và trả lời được thêm vào trong CRM cần xác minh để gửi email.
+2. Để gửi email, việc xác minh tất cả các email được thêm vào trong cấu hình cài đặt Email là phải.
+3. Bạn không thể lưu cài đặt email mà không cần xác minh tất cả địa chỉ email.
+4. Bạn cũng có thể gửi email xác minh đến và trả lời các địa chỉ từ việc soạn email và cửa sổ gửi email của luồng công việc.
