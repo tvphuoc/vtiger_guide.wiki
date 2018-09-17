@@ -5,3 +5,4 @@ Người dùng là nhân viên trong tổ chức của bạn có thể đăng nh
 Chú thích! Chỉ người dùng quản trị mới có đặc quyền truy cập trang cài đặt và thêm người dùng mới vào CRM.
 
 **Thêm người dùng mới**
+xem trên https://www.vtiger.com/docs/administrator-settings-guide/users
